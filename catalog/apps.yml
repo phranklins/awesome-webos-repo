@@ -7,14 +7,14 @@ youtube_collision_note: Same app id as webosbrew YouTube AdFree and the other Yo
   Only one of these three can be installed at a time; installing another replaces or conflicts with the
   one you already have. Uninstall the official LG YouTube app before installing any of them.
 apps:
-- name: Animal Crossing Port for WebOS TVs
-  id: org.animalcrossingwebos.app
+- name: Animal Crossing
+  id: io.github.pustal.animalcrossingwebos
   repository: https://github.com/pustal/Animal-Crossing-WebOS
   label: needs_notice
   notice: Requires game assets you already own. Read the project README before installing.
   source:
     type: manifest_url
-    url: https://github.com/pustal/Animal-Crossing-WebOS/releases/latest/download/org.animalcrossingwebos.app.manifest.json
+    url: https://github.com/pustal/animal-crossing-webos/releases/latest/download/io.github.pustal.animalcrossingwebos.manifest.json
 - name: ATLauncher
   id: com.ratelimits.atlauncher
   repository: https://github.com/ratelimits/atlauncher
@@ -95,19 +95,10 @@ apps:
 - name: Hearth
   id: tld.my.customlauncher
   repository: https://github.com/rudra-avatar/Hearth
-  label: needs_notice
-  notice: Requires a rooted TV (or root for full features). Read the project README.
+  label: packaged
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/rudra-avatar/Hearth/main/repo/apps.json
-- name: Hotaru
-  id: com.renjfk.hotaru
-  repository: https://github.com/renjfk/hotaru-webos
-  label: needs_notice
-  source:
-    type: manifest_url
-    url: https://github.com/renjfk/hotaru-webos/releases/latest/download/com.renjfk.hotaru.manifest.json
-  notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: LG-USB-2-ETH0
   id: org.ohmybahgosh.lgusb2eth0
   repository: https://github.com/ohmybahgosh/LG-USB-2-ETH0
@@ -140,21 +131,20 @@ apps:
   source:
     type: manifest_url
     url: https://github.com/ihtisham1211/native-tv/releases/latest/download/io.github.ihtisham1211.nativetv.manifest.json
-- name: native-jelly
-  id: com.sostk.nativejelly
-  repository: https://github.com/sostk/native-jelly
-  label: packaged
-  source:
-    type: manifest_url
-    url: https://github.com/sostk/native-jelly/releases/latest/download/com.sostk.nativejelly.manifest.json
 - name: NightLight
   id: org.nightlightwebos.app
   repository: https://github.com/evilbananas/nightlight-webos
-  label: needs_notice
+  label: packaged
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/evilbananas/nightlight-webos/gh-pages/repo.json
-  notice: Requires a rooted TV (or root for full features). Read the project README.
+- name: Nuvio Native
+  id: com.nuvionative.app
+  repository: https://github.com/Rofocale11/nuvio-native
+  label: packaged
+  source:
+    type: manifest_url
+    url: https://github.com/rofocale11/nuvio-native/releases/latest/download/com.nuvionative.app.manifest.json
 - name: Nuvio Native Legacy
   id: space.nuvio.native.legacy
   repository: https://github.com/iqui27/nuvio-native-legacy
@@ -169,6 +159,13 @@ apps:
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/NuvioMedia/NuvioTVWebOS/main/webosbrew/apps.json
+- name: Octane for Twitch
+  id: io.github.andreswhr.octane.twitch
+  repository: https://github.com/andreswhr/octane-twitch
+  label: packaged
+  source:
+    type: manifest_url
+    url: https://github.com/andreswhr/octane-twitch/releases/latest/download/io.github.andreswhr.octane.twitch.manifest.json
 - name: oscar-cam
   id: com.larrysweb.oscarcam
   repository: https://github.com/larrysweb/oscar-cam
@@ -185,6 +182,14 @@ apps:
   source:
     type: manifest_url
     url: https://github.com/JulioFerrero/own-your-glass/releases/latest/download/org.ownyourglass.control.manifest.json
+- name: Robin Browser
+  id: io.github.mihai2mn.robin
+  repository: https://github.com/mihai2mn/robin-webos
+  label: needs_notice
+  source:
+    type: repo_json
+    url: https://raw.githubusercontent.com/mihai2mn/robin-webos/main/webos-repo/apps.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: RustCouch
   id: io.github.danzig666.remotedesktv
   repository: https://github.com/danzig666/webos-rustdesk-client
@@ -196,8 +201,7 @@ apps:
 - name: Simple LG Launcher
   id: tld.my.simplelauncher
   repository: https://github.com/fardroid/Simple-LG-launcher
-  label: needs_notice
-  notice: Requires a rooted TV (or root for full features). Read the project README.
+  label: packaged
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/fardroid/Simple-LG-launcher/main/repo/apps.json
@@ -209,14 +213,21 @@ apps:
     type: manifest_url
     url: https://github.com/ryanspice/skifreewebos/releases/latest/download/com.ryanspice.skifree.manifest.json
   notice: Requires a rooted TV (or root for full features). Read the project README.
+- name: Sonic 3 - Angel Island Revisited
+  id: io.github.pustal.sonic3airknucklesweb
+  repository: https://github.com/pustal/Sonic-3-A.I.R.-Knuckles-Web
+  label: packaged
+  source:
+    type: manifest_url
+    url: https://github.com/pustal/sonic-3-a.i.r.-knuckles-web/releases/latest/download/io.github.pustal.sonic3airknucklesweb.manifest.json
 - name: SonicWebMania
-  id: org.sonicwebmania.app
+  id: io.github.pustal.animalcrossingwebos
   repository: https://github.com/pustal/SonicWebMania
   label: needs_notice
   notice: Requires game assets you already own. Read the project README before installing.
   source:
-    type: manifest_url
-    url: https://github.com/pustal/SonicWebMania/releases/latest/download/org.sonicwebmania.app.manifest.json
+    type: repo_json
+    url: https://pustal.github.io/webos-repo/api/apps.json
 - name: Speedtest CLI
   id: io.github.danzig666.speedtest
   repository: https://github.com/danzig666/webos-speedtest
@@ -226,12 +237,12 @@ apps:
     url: https://raw.githubusercontent.com/danzig666/webos-speedtest/main/homebrew/apps.json
   notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: StashWebOS
-  id: org.stashwebos.app
+  id: io.github.pustal.stashwebos
   repository: https://github.com/pustal/StashWebOS
   label: packaged
   source:
     type: manifest_url
-    url: https://github.com/pustal/StashWebOS/releases/latest/download/org.stashwebos.app.manifest.json
+    url: https://github.com/pustal/stashwebos/releases/latest/download/io.github.pustal.stashwebos.manifest.json
 - name: StremCompat
   id: io.github.alexesmm.legacytv
   repository: https://github.com/Alexesmm/stremcompat-lg-webos
@@ -247,6 +258,22 @@ apps:
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/ohmybahgosh/TiviBro/homebrew/repo.json
+- name: USB Audio
+  id: org.ohmybahgosh.usbaudio
+  repository: https://github.com/ohmybahgosh/WEBOS-USB-AUDIO
+  label: needs_notice
+  source:
+    type: manifest_url
+    url: https://github.com/ohmybahgosh/webos-usb-audio/releases/latest/download/org.ohmybahgosh.usbaudio.manifest.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
+- name: Web Mario 64
+  id: io.github.pustal.webmario64
+  repository: https://github.com/pustal/Web-Mario-64
+  label: needs_notice
+  source:
+    type: manifest_url
+    url: https://github.com/pustal/web-mario-64/releases/latest/download/io.github.pustal.webmario64.manifest.json
+  notice: Requires game assets you already own. Read the project README before installing.
 - name: Webmon
   id: org.webmon.app
   repository: https://github.com/pustal/Webmon
@@ -263,6 +290,22 @@ apps:
   source:
     type: manifest_url
     url: https://github.com/ohmybahgosh/WEBOS-ENTWARE-INSTALLER/releases/latest/download/org.ohmybahgosh.entware.manifest.json
+- name: WebOS-ATL
+  id: io.github.sarahahzub.webosatl
+  repository: https://github.com/sarahahzub/WebOS-ATL
+  label: needs_notice
+  source:
+    type: repo_json
+    url: https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/webosbrew/apps.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
+- name: WebSpace
+  id: io.github.pustal.webspace
+  repository: https://github.com/pustal/WebSpace
+  label: needs_notice
+  source:
+    type: manifest_url
+    url: https://github.com/pustal/webspace/releases/latest/download/io.github.pustal.webspace.manifest.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: WiiOS
   id: com.wiios.launcher
   repository: https://github.com/KaykCaputo/WiiOS-webOS
@@ -270,6 +313,13 @@ apps:
   source:
     type: manifest_url
     url: https://github.com/kaykcaputo/wiios-webos/releases/latest/download/com.wiios.launcher.homebrew.manifest.json
+- name: Wren Browser
+  id: org.csweb.tv
+  repository: https://github.com/sostk/webos-wpe-browser
+  label: packaged
+  source:
+    type: repo_json
+    url: https://native-webos.github.io/webos-apps-repo/api/apps.json
 - name: YouTube AdFree
   id: youtube.leanback.v4
   repository: https://github.com/webosbrew/youtube-webos
@@ -307,8 +357,7 @@ apps:
 - name: ytnative
   id: io.github.danzig666.ytnative
   repository: https://github.com/danzig666/ytnative
-  label: needs_notice
+  label: packaged
   source:
     type: repo_json
     url: https://danzig666.github.io/ytnative/api/apps.json
-  notice: Requires a rooted TV (or root for full features). Read the project README.
