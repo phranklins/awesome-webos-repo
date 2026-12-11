@@ -116,16 +116,16 @@
       "manifest": {
         "id": "org.bolli.youtube",
         "title": "Bolli YouTube",
-        "version": "0.1.399",
+        "version": "0.1.400",
         "type": "web",
         "appDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block and skips sponsor segments.",
         "iconUri": "https://aktiwers.github.io/bolli-homebrew/icons/org.bolli.youtube.png",
         "sourceUrl": "https://github.com/aktiwers/bolli-youtube",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.399/bolli-youtube.ipk",
-        "ipkSize": 4402054,
+        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.400/bolli-youtube.ipk",
+        "ipkSize": 4995132,
         "ipkHash": {
-          "sha256": "162f854f480ee843185b769a2b05d91b85d613852c245a13f683e205494352b1"
+          "sha256": "a6c2c3cff3f3147ddd0ec97bf5c5d8783f2c0dd0401ae378cae28299dc0c46ef"
         }
       },
       "shortDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block...",
@@ -138,16 +138,16 @@
       "manifest": {
         "id": "org.bolli.youtube",
         "title": "Bolli YouTube",
-        "version": "0.1.399",
+        "version": "0.1.400",
         "type": "web",
         "appDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block and skips sponsor segments.",
         "iconUri": "https://aktiwers.github.io/bolli-homebrew/icons/org.bolli.youtube.png",
         "sourceUrl": "https://github.com/aktiwers/bolli-youtube",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.399/bolli-youtube.ipk",
-        "ipkSize": 4402054,
+        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.400/bolli-youtube.ipk",
+        "ipkSize": 4995132,
         "ipkHash": {
-          "sha256": "162f854f480ee843185b769a2b05d91b85d613852c245a13f683e205494352b1"
+          "sha256": "a6c2c3cff3f3147ddd0ec97bf5c5d8783f2c0dd0401ae378cae28299dc0c46ef"
         }
       },
       "shortDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block...",
@@ -219,26 +219,69 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/csweb-tv.html"
     },
     {
+      "id": "com.lennylxx.devmodeforever",
+      "title": "Dev Mode Forever",
+      "iconUri": "https://raw.githubusercontent.com/lennylxx/lg-devmode-forever/main/app/icon.png",
+      "manifest": {
+        "id": "com.lennylxx.devmodeforever",
+        "version": "1.0.2",
+        "type": "web",
+        "title": "Dev Mode Forever",
+        "appDescription": "Preserves Developer Mode, its official session token, and session time without root.",
+        "iconUri": "https://raw.githubusercontent.com/lennylxx/lg-devmode-forever/main/app/icon.png",
+        "sourceUrl": "https://github.com/lennylxx/lg-devmode-forever",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/lennylxx/lg-devmode-forever/releases/latest/download/com.lennylxx.devmodeforever_1.0.2_all.ipk",
+        "ipkHash": {
+          "sha256": "5325a7f79a3a8a959dd7041ec7c9bce4a695d3b9dbc5726e8101ec658aeb2d30"
+        }
+      },
+      "shortDescription": "Preserves Developer Mode, its official session token, and session time without root.",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/lg-devmode-forever.html"
+    },
+    {
       "id": "io.github.josippapez.dtsenabler",
       "title": "DTS Enabler",
       "iconUri": "https://raw.githubusercontent.com/josippapez/dts_restore_plus/main/assets/icon160.png",
       "manifest": {
         "id": "io.github.josippapez.dtsenabler",
-        "version": "2.97.1",
+        "version": "2.97.3",
         "type": "web",
         "title": "DTS Enabler",
         "appDescription": "Restore DTS and Dolby TrueHD/MLP audio on rooted LG webOS 25 TVs, including DTS and TrueHD in MKV, MP4, TS and M2TS. Also offers exact-firmware experimental DTS support for C2/G2 via explicit opt-in. Requires the Homebrew Channel + root.",
         "iconUri": "https://raw.githubusercontent.com/josippapez/dts_restore_plus/main/assets/icon160.png",
         "sourceUrl": "https://github.com/josippapez/dts_restore_plus",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.97.1/io.github.josippapez.dtsenabler_2.97.1_all.ipk",
-        "ipkSize": 38894584,
+        "ipkUrl": "https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.97.3/io.github.josippapez.dtsenabler_2.97.3_all.ipk",
+        "ipkSize": 38898340,
         "ipkHash": {
-          "sha256": "a3419cfe825ea3f67ec54c7c429d25a1f56ad52af07075d0d835ebae0d629579"
+          "sha256": "bdf6a73c5e314da69a93115866d7fa6b2b2f6f284d05b4094b54698250eab74e"
         }
       },
       "shortDescription": "Restore DTS and Dolby TrueHD/MLP audio on rooted LG webOS 25 TVs, including DTS and TrueHD in MKV, MP4, TS and M2TS....",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/dts-restore-plus.html"
+    },
+    {
+      "id": "com.ember.launcher",
+      "title": "Ember",
+      "iconUri": "https://raw.githubusercontent.com/anned20/ember/main/assets/icon-130-v9.png",
+      "manifest": {
+        "id": "com.ember.launcher",
+        "version": "0.10.1",
+        "type": "web",
+        "title": "Ember",
+        "appDescription": "Warm, bright, yours.",
+        "iconUri": "https://raw.githubusercontent.com/anned20/ember/main/assets/icon-130-v9.png",
+        "sourceUrl": "https://github.com/anned20/ember",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/anned20/ember/releases/download/v0.10.1/com.ember.launcher_0.10.1_all.ipk",
+        "ipkHash": {
+          "sha256": "dd269c1ab028addd3c97128cd4881cc76a5c559a9ee3c5220938be4314ece5f6"
+        },
+        "ipkSize": 16078628
+      },
+      "shortDescription": "Warm, bright, yours.",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/ember.html"
     },
     {
       "id": "org.ohmybahgosh.entware",
@@ -309,16 +352,16 @@
       "iconUri": "https://raw.githubusercontent.com/rorygallagher2024/glasshouse/main/server/assets/dashboard-app/assets/icon130.png",
       "manifest": {
         "id": "io.github.rorygallagher2024.lg-webos-dashboard",
-        "version": "0.168.0",
+        "version": "0.170.0",
         "type": "web",
         "title": "Glasshouse",
         "appDescription": "Own the glass. Dashboard, privacy controls and Home Assistant bridge for rooted LG TVs",
         "iconUri": "https://raw.githubusercontent.com/rorygallagher2024/glasshouse/main/server/assets/dashboard-app/assets/icon130.png",
         "sourceUrl": "https://github.com/rorygallagher2024/glasshouse",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/rorygallagher2024/glasshouse/releases/latest/download/io.github.rorygallagher2024.lg-webos-dashboard_0.168.0_all.ipk",
+        "ipkUrl": "https://github.com/rorygallagher2024/glasshouse/releases/latest/download/io.github.rorygallagher2024.lg-webos-dashboard_0.170.0_all.ipk",
         "ipkHash": {
-          "sha256": "5c4ea126347f416bee4ea91ecbdfedcb5adb3384a0bc8a1c04ee8ea92265c329"
+          "sha256": "ecc8a0dfc955718d217bf1a57b037180c577e0a719949945d830ea6f06d86036"
         }
       },
       "shortDescription": "Own the glass. Dashboard, privacy controls and Home Assistant bridge for rooted LG TVs",
@@ -478,22 +521,22 @@
     {
       "id": "com.nuvionative.app",
       "title": "Nuvio Native",
-      "iconUri": "https://raw.githubusercontent.com/Rofocale11/nuvio-native/1d93d18f261e3624342744574b6f5479b78d7256/pkg/icon160.png",
+      "iconUri": "https://raw.githubusercontent.com/Rofocale11/nuvio-native/cd69e9969b487685d63b9d3a3549e7fc18cb6d03/pkg/icon160.png",
       "manifest": {
         "id": "com.nuvionative.app",
-        "version": "0.1.3",
+        "version": "0.1.4",
         "type": "native",
         "title": "Nuvio Native",
         "appDescription": "Native Stremio-addon client for Nuvio",
-        "iconUri": "https://raw.githubusercontent.com/Rofocale11/nuvio-native/1d93d18f261e3624342744574b6f5479b78d7256/pkg/icon160.png",
+        "iconUri": "https://raw.githubusercontent.com/Rofocale11/nuvio-native/cd69e9969b487685d63b9d3a3549e7fc18cb6d03/pkg/icon160.png",
         "sourceUrl": "https://github.com/Rofocale11/nuvio-native",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/rofocale11/nuvio-native/releases/latest/download/com.nuvionative.app_0.1.3_arm.ipk",
+        "ipkUrl": "https://github.com/rofocale11/nuvio-native/releases/latest/download/com.nuvionative.app_0.1.4_arm.ipk",
         "ipkHash": {
-          "sha256": "e9dfa15b9768113497d2f9498155e5dcba722d46b1bb884de51337c23c815ec8"
+          "sha256": "20a37be28977f17dbbe2b3394600934e33ca0097099c80e7b80c8a5ddc744cef"
         },
-        "ipkSize": 27605224,
-        "installedSize": 53368
+        "ipkSize": 27875746,
+        "installedSize": 53787
       },
       "shortDescription": "Native Stremio-addon client for Nuvio",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/nuvio-native.html"
@@ -542,6 +585,27 @@
       },
       "shortDescription": "Native ad-free Twitch client for LG webOS TVs",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/octane-for-twitch.html"
+    },
+    {
+      "id": "io.github.devic021.openhome",
+      "title": "OpenHome",
+      "iconUri": "https://raw.githubusercontent.com/devic021/openhome-webos/main/src/largeIcon.png",
+      "manifest": {
+        "id": "io.github.devic021.openhome",
+        "version": "1.4.2",
+        "type": "web",
+        "title": "OpenHome",
+        "iconUri": "https://raw.githubusercontent.com/devic021/openhome-webos/main/src/largeIcon.png",
+        "sourceUrl": "https://github.com/devic021/openhome-webos",
+        "rootRequired": "optional",
+        "ipkUrl": "https://github.com/devic021/openhome-webos/releases/latest/download/io.github.devic021.openhome_1.4.2_all.ipk",
+        "ipkHash": {
+          "sha256": "c52dcb8b3a8dd7b3fd78d7ee33328dd31a1dea54612ccdb841fa246b88c09f69"
+        },
+        "ipkSize": 32473074,
+        "installedSize": 33254436
+      },
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/openhome-webos.html"
     },
     {
       "id": "com.larrysweb.oscarcam",
@@ -768,21 +832,21 @@
       "iconUri": "https://raw.githubusercontent.com/ohmybahgosh/TiviBro/main/logos/clean/tivibro-icon-512.png",
       "manifest": {
         "id": "app.tivibro.tv",
-        "version": "0.5.10302",
+        "version": "0.5.10305",
         "type": "web",
         "title": "TiviBro",
-        "appDescription": "Test build 0.6.0-alpha.302.  Free, guide-first IPTV player for your own Xtream Codes, M3U or Stalker portal subscription: a free DVR, live pause, Multiview, Skip intro and live sports scores",
+        "appDescription": "Test build 0.6.0-alpha.305.  Free, guide-first IPTV player for your own Xtream Codes, M3U or Stalker portal subscription: a free DVR, live pause, Multiview, Skip intro and live sports scores",
         "iconUri": "https://raw.githubusercontent.com/ohmybahgosh/TiviBro/main/logos/clean/tivibro-icon-512.png",
         "sourceUrl": "https://github.com/ohmybahgosh/TiviBro",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/ohmybahgosh/TiviBro/releases/download/v0.6.0-alpha.302/app.tivibro.tv_0.5.10302_all.ipk",
-        "ipkSize": 13446954,
+        "ipkUrl": "https://github.com/ohmybahgosh/TiviBro/releases/download/v0.6.0-alpha.305/app.tivibro.tv_0.5.10305_all.ipk",
+        "ipkSize": 13452196,
         "ipkHash": {
-          "sha256": "79a744d4f4532b0f9a6da71c4ebc684d7e6b5f6fb6bb6ea9e84b7d74849942a8"
+          "sha256": "cbf0556d093f20f667bd78b637ff2e4ebfd62a9a2c77caeb95c2be0047f70db1"
         },
-        "tivibroSig": "IfREtLnt9fqJWnp4HT6WR1Tl+p5kZ7n8p6NdBtnYJGEML1etAD30xkA6B+8zN7ZTVapRK7KxIBu6WjbfSh8TyeLM2V0Mp/I59b/SqeKG6uYR7XYnxnr5UGL+IJIgIKNjRUmAYo5U7NzOMAWl1UDQIjbtYW0ED8ooKs0wBEGbwT9gp98k5kR0KaYOHsOmDYLYrg47AER0cLEzL55PValcRYZaunYUTNcbYcjhN3ls9WRLgzugZRtAv6r1V40iPWIHoQ1rjXxjmGJudrhhPhF7P2az09aFEdlvmSGp4qhlz00gFjQBV8tvKu/gm+h5p7TqwoZJbs+Ka3Gf6QbDJnLg3nYj1CoBkj3g8XZPirBj14G8VQxVOIpctzXBQdzkLlKhpDQ83j2nm2biaHNfo1Gfy2UoL5p56QX01aNln3S3QQ3fg0GRfASwqlpDk/egdRoqZD5teoEowkeTAvcLWugiYyOAiZWwepB91Mnz219/+Siwy/jXF7Hf0PyoE/5T1Sw5"
+        "tivibroSig": "rqtNI/iTuh0pXv9sgLL+z2OjkHXHO/uMDB9bu1kmLIyb+F0TAlWypAPt0DKSUB9btLHIU5FfMBTgCWAXHCCcqAGc4zj6jzvJ6is+o+1YQSyk9O5JHX3IpZsoJ9ORklR2ueeHcamJ9ja2bs/XaMVTPWWgEMs7oY+UNmp41THPVGBi1A7U6bomaMiH6cYrY/8vgxmXwJKro+WBI2rxYwx/tZuaM1ALYdljqug38X8KLZlqB8Vn0sqQvdiDvXRn5H+0u4xauDb3TBClUX/lZmiI6sKmCkIQ24f7JIT9Mas1gld93hw3rtIid8VgoqPksl/k6MJAejowQ+VmM9dQ3yuHhbvno7HKwk7HVDB/dhmjef817W40S9x1NWkz0frCLdMKWV74f+chy/ss9XjIL6xVctf4rhaD80Wu7mD16Dgg6bAUkVLr7uLJvRKT+5Ai59+p5+q73GE7IEnWlAoqJUgQZv5pXy6DUhFlmKXmWAcdo6M5x+gKHDwiew+fKedFOzRH"
       },
-      "shortDescription": "Test build 0.6.0-alpha.302: The ultimate IPTV player for LG webOS",
+      "shortDescription": "Test build 0.6.0-alpha.305: The ultimate IPTV player for LG webOS",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/tivibro.html"
     },
     {
@@ -976,21 +1040,21 @@
     {
       "id": "io.github.danzig666.ytnative",
       "title": "ytnative",
-      "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.89/crates/app/pkg/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.90/crates/app/pkg/icon.png",
       "manifest": {
         "appDescription": "SmartTube ported to LG webOS: a native (Rust) YouTube client for the TV, without ads",
-        "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.89/crates/app/pkg/icon.png",
+        "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.90/crates/app/pkg/icon.png",
         "id": "io.github.danzig666.ytnative",
         "ipkHash": {
-          "sha256": "fdc0e629a97fbca30b46df778b785ad8c69fe03dfce062ac6ed0340ba1829221"
+          "sha256": "ddb3c12fc53cea7c7a870924ae9648ab27bd73e323d0fa4ea2b86b2b5b9257c4"
         },
-        "ipkSize": 15513156,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.89/io.github.danzig666.ytnative_0.2.89_arm.ipk",
+        "ipkSize": 15518132,
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.90/io.github.danzig666.ytnative_0.2.90_arm.ipk",
         "rootRequired": false,
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "title": "ytnative",
         "type": "native",
-        "version": "0.2.89"
+        "version": "0.2.90"
       },
       "shortDescription": "SmartTube for LG webOS: a native YouTube client without ads",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/ytnative.html"
