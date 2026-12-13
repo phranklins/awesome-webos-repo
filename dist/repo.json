@@ -352,16 +352,16 @@
       "iconUri": "https://raw.githubusercontent.com/rorygallagher2024/glasshouse/main/server/assets/dashboard-app/assets/icon130.png",
       "manifest": {
         "id": "io.github.rorygallagher2024.lg-webos-dashboard",
-        "version": "0.173.0",
+        "version": "0.174.0",
         "type": "web",
         "title": "Glasshouse",
         "appDescription": "Own the glass. Dashboard, privacy controls and Home Assistant bridge for rooted LG TVs",
         "iconUri": "https://raw.githubusercontent.com/rorygallagher2024/glasshouse/main/server/assets/dashboard-app/assets/icon130.png",
         "sourceUrl": "https://github.com/rorygallagher2024/glasshouse",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/rorygallagher2024/glasshouse/releases/latest/download/io.github.rorygallagher2024.lg-webos-dashboard_0.173.0_all.ipk",
+        "ipkUrl": "https://github.com/rorygallagher2024/glasshouse/releases/latest/download/io.github.rorygallagher2024.lg-webos-dashboard_0.174.0_all.ipk",
         "ipkHash": {
-          "sha256": "f6da668baf42f5036eed91b08cfa273e38a91943e6f0bcee46390f8acc443170"
+          "sha256": "a50584a55f7f46c4a711dfe263ef6a345b824548efe6d6a1c81a20fcc73a6fa0"
         }
       },
       "shortDescription": "Own the glass. Dashboard, privacy controls and Home Assistant bridge for rooted LG TVs",
@@ -832,21 +832,21 @@
       "iconUri": "https://raw.githubusercontent.com/ohmybahgosh/TiviBro/main/logos/clean/tivibro-icon-512.png",
       "manifest": {
         "id": "app.tivibro.tv",
-        "version": "0.5.10310",
+        "version": "0.5.10312",
         "type": "web",
         "title": "TiviBro",
-        "appDescription": "Test build 0.6.0-alpha.310.  Free, guide-first IPTV player for your own Xtream Codes, M3U or Stalker portal subscription: a free DVR, live pause, Multiview, Skip intro and live sports scores",
+        "appDescription": "Test build 0.6.0-alpha.312.  Free, guide-first IPTV player for your own Xtream Codes, M3U or Stalker portal subscription: a free DVR, live pause, Multiview, Skip intro and live sports scores",
         "iconUri": "https://raw.githubusercontent.com/ohmybahgosh/TiviBro/main/logos/clean/tivibro-icon-512.png",
         "sourceUrl": "https://github.com/ohmybahgosh/TiviBro",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/ohmybahgosh/TiviBro/releases/download/v0.6.0-alpha.310/app.tivibro.tv_0.5.10310_all.ipk",
-        "ipkSize": 13466172,
+        "ipkUrl": "https://github.com/ohmybahgosh/TiviBro/releases/download/v0.6.0-alpha.312/app.tivibro.tv_0.5.10312_all.ipk",
+        "ipkSize": 13486124,
         "ipkHash": {
-          "sha256": "a4c9b99a536e6a1172749777ca6a09f51ceffaa226c4358a154caa93d245c3bc"
+          "sha256": "0b7b6d280ba22bd91cd08e6a5a9692de7215f318dcb1711d1c30fab7af5c0766"
         },
-        "tivibroSig": "BBrlcg0vjfwcl5gxXONPVcTowKdC6DliqGFU42du0IqnEWzN6+P/C5coeIxg1TpOTtlXtFmAcA/0RT3AwoNj0C6MUyCsS/ekMJ/MFHIY+Pq+nJGbXMZmQP0oGmTP+LLKfcXFb9KdJBHVXTGpSbsGsjhHDoW9pJu3zA87NkPKIGcWeWuB+8wFy5+vnJDdTzbV3RoW5+9yYICjTTE39GekjGQuQzjJd1a8UGtdYFLQL2t15GywVIk8BHHzx3H2rOHuMUDW33WXs0IwMSpVqt2OrH9XGXy7fZ5FQ4HHebJZ6hI18du9kisvkyxMi+J4aPB0diL/gGZQTqXoMRlNYoVCOnYGdnDLEuyA3xqHEhCoGJ4dC2ucBxOL0eeRt7A/4gd0BSPN7ilxaGXE3tPF8ooKF0and8LCgxfL15LVTgsd75GPTwJKuYp0HnK1D5NoTuOZ0QQsaeLJtem8ZYRfvtL+TkhKpjz8qr1/chPG2jq2FPwHfpvnr3zF73JKalT2ouAL"
+        "tivibroSig": "TenCLcrBN3Bdo230C5jyd49nHTkiJ93cppN7U5Lgjrh4mbDgmNhmUn7SXBuKIRKRZ86odM1OWi1XouE/DMyvd+TpuYGTtbhlAtX/CvlaleHAfZNaC8OvWbgDmIkKknTS0hlrexSpPmg0bdOVLuLCGcug9euV8RYOnqdP6pJns9NuCrOnCiytT25ml7TxUKPSWZO/FbYmR0TlAt8Ot2nDYQ55Sn+hJJ9IyjGTBJT7L7216C4W1AT8Hdpt2YET084a78ix42llaavr6u2yB+4YDgAoy7f+81RKqV2gf64ha4eSt2Gxdrm7UnvqdGZ35wWFDOIV/8kd3Fa7rc8MzYzxyjqAxMZhhweqs2zX9RYqwEKa25NBshiXhwgAp70Y6bOUiewdTlC6Kq15m+sOklcxidIwTPGfDa1jEaMtmbkK3lQpGJwDd5XtNpJUwu+x840ZmJlYT5bDovBortFQ6vLpksEPCt0pE/Xas1HymVZ/21Z57Ix+ClkTZaecGcOo5qGQ"
       },
-      "shortDescription": "Test build 0.6.0-alpha.310: The ultimate IPTV player for LG webOS",
+      "shortDescription": "Test build 0.6.0-alpha.312: The ultimate IPTV player for LG webOS",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/tivibro.html"
     },
     {
@@ -1040,21 +1040,21 @@
     {
       "id": "io.github.danzig666.ytnative",
       "title": "ytnative",
-      "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.91/crates/app/pkg/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.92/crates/app/pkg/icon.png",
       "manifest": {
         "appDescription": "SmartTube ported to LG webOS: a native (Rust) YouTube client for the TV, without ads",
-        "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.91/crates/app/pkg/icon.png",
+        "iconUri": "https://raw.githubusercontent.com/danzig666/ytnative/v0.2.92/crates/app/pkg/icon.png",
         "id": "io.github.danzig666.ytnative",
         "ipkHash": {
-          "sha256": "8335b3ac433b5101e05d4b6a9032d06dde8e266f7c5dc1a218a1cdd2cccbd11c"
+          "sha256": "ebeca880fb601c18d28ffff4e7f78823d5b0599316492ebb16ab32d21569107b"
         },
-        "ipkSize": 15541388,
-        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.91/io.github.danzig666.ytnative_0.2.91_arm.ipk",
+        "ipkSize": 15553172,
+        "ipkUrl": "https://github.com/danzig666/ytnative/releases/download/v0.2.92/io.github.danzig666.ytnative_0.2.92_arm.ipk",
         "rootRequired": false,
         "sourceUrl": "https://github.com/danzig666/ytnative",
         "title": "ytnative",
         "type": "native",
-        "version": "0.2.91"
+        "version": "0.2.92"
       },
       "shortDescription": "SmartTube for LG webOS: a native YouTube client without ads",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/phranklins/awesome-webos-repo/main/descriptions/ytnative.html"
