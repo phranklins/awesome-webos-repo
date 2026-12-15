@@ -107,6 +107,14 @@ apps:
   source:
     type: repo_json
     url: https://raw.githubusercontent.com/rudra-avatar/Hearth/main/repo/apps.json
+- name: Islamic TV OS
+  id: com.islamic.tv.sanctuary
+  repository: https://github.com/Islamicdevcoder/islamic-tv-os
+  label: needs_notice
+  source:
+    type: manifest_url
+    url: https://github.com/islamicdevcoder/islamic-tv-os/releases/latest/download/com.islamic.tv.sanctuary.manifest.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: lg-devmode-forever
   id: com.lennylxx.devmodeforever
   repository: https://github.com/lennylxx/lg-devmode-forever
@@ -123,6 +131,14 @@ apps:
   source:
     type: manifest_url
     url: https://github.com/ohmybahgosh/LG-USB-2-ETH0/releases/latest/download/org.ohmybahgosh.lgusb2eth0.manifest.json
+- name: Lumen Mod
+  id: com.braunglasrakete.lumen
+  repository: https://github.com/braunglasrakete/lumen-webos
+  label: needs_notice
+  source:
+    type: repo_json
+    url: https://raw.githubusercontent.com/braunglasrakete/lumen-webos/hbc-repo/stable/apps.json
+  notice: Requires a rooted TV (or root for full features). Read the project README.
 - name: Lumen webOS fork
   id: com.ammar027.lumen
   repository: https://github.com/ammar027/lumen-webos
