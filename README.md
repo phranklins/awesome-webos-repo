@@ -1,3 +1,6 @@
+##DEPRECATED##
+[awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) now generates its own URL and no longer needs this separate repo to do so
+
 # awesome-webos Homebrew Channel catalog
 
 One Homebrew Channel repository for community webOS apps from [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) that are **not** already in the official [webosbrew catalog](https://repo.webosbrew.org/).
